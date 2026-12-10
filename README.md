@@ -57,9 +57,8 @@ Unlike standard classification models evaluated with ROC-AUC, Causal Uplift mode
 
 ### 1. Clone this repository
 
-git clone https://github.com/Satya12319/customer-churn-uplift-pipeline.git
+git clone [https://github.com/Satya12319/customer-churn-uplift-pipeline.git](https://github.com/Satya12319/customer-churn-uplift-pipeline.git)
 cd customer-churn-uplift-pipeline
-
 
 
 ### 2. Install dependencies
