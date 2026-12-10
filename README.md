@@ -51,8 +51,6 @@ Unlike standard classification models evaluated with ROC-AUC, Causal Uplift mode
 - **Business Intelligence & Reporting:** Microsoft Power BI Desktop, DAX, Custom Quadrant Visuals
 - **Version Control:** Git, GitHub
 
--
-
 ## 🚀 Quick Start Guide
 
 ### 1. Clone this repository
