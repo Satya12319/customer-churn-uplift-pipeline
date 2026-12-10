@@ -1,9 +1,9 @@
 # 🚀 AI-Driven Customer Churn Uplift Strategy
 
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Power BI](https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=flat&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/Model-XGBoost%20T--Learner-orange)
+![Power BI](https://img.shields.io/badge/Dashboard-Power%20BI-yellow?logo=powerbi&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
 ## 💡 The Core Problem: Why Traditional Churn Models Fail
 
@@ -57,8 +57,9 @@ Unlike standard classification models evaluated with ROC-AUC, Causal Uplift mode
 
 ### 1. Clone this repository
 
-git clone [https://github.com/Satya12319/customer-churn-uplift.git](https://github.com/Satya12319/customer-churn-uplift.git)
-cd customer-churn-uplift
+git clone https://github.com/Satya12319/customer-churn-uplift-pipeline.git
+cd customer-churn-uplift-pipeline
+
 
 ### 2. Install dependencies
 pip install -r requirements.txt
