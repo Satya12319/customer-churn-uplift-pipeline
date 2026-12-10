@@ -61,6 +61,7 @@ git clone https://github.com/Satya12319/customer-churn-uplift-pipeline.git
 cd customer-churn-uplift-pipeline
 
 
+
 ### 2. Install dependencies
 pip install -r requirements.txt
 
@@ -68,4 +69,4 @@ pip install -r requirements.txt
 
 * **GitHub:** [@Satya12319](https://github.com/Satya12319)
 * **LinkedIn:** [Satya Prakash Singh](https://www.google.com/search?q=https://linkedin.com/in/satya-prakash-singh-266961318)
-* **Email:** [ssatyasingh598@gmail.com](https://www.google.com/search?q=mailto%3Assatyasingh598%40gmail.com
+* **Email:** [ssatyasingh598@gmail.com](mailto:ssatyasingh598@gmail.com)
