@@ -94,4 +94,5 @@ with col_btn2:
         "text/csv"
     )
 
-st.dataframe(filtered_df.head(50), use_container_width=True)
+st.dataframe(filtered_df.reset_index(drop=True), use_container_width=True)
+
