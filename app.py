@@ -63,7 +63,10 @@ c1, c2, c3, c4 = st.columns(4)
 c1.metric("Total Customers", f"{len(df):,}")
 
 persuadables_df = df[df[seg_col].astype(str).str.contains("persuadable", case=False, na=False)]
-c2.metric("Target Persuadables", f"{len(persuadables_df):,}")
+c2_label = "Target Persuadables" if selected_seg == "All" else f"{selected_seg.split(' (')[0]} Count"
+c2_value = len(persuadables_df) if selected_seg == "All" else len(filtered_df)
+c2.metric(c2_label, f"{c2_value:,}")
+
 
 c3.metric("Avg Uplift Score", f"{filtered_df[uplift_col].mean():.4f}")
 
