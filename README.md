@@ -1,5 +1,5 @@
 # 🚀 AI-Driven Customer Churn Uplift Strategy
-
+[![Live Streamlit App](https://img.shields.io/badge/Streamlit-Live_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://customer-churn-uplift-pipeline.streamlit.app)
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/Model-XGBoost%20T--Learner-orange)
 ![Power BI](https://img.shields.io/badge/Dashboard-Power%20BI-yellow?logo=powerbi&logoColor=black)
@@ -32,8 +32,13 @@ Instead of predicting **risk**, Uplift Modeling predicts **persuadability** — 
 - **📉 Budget Optimization:** Reduced simulated marketing outreach waste by **30%** by eliminating spend on *Sure Things* and *Sleeping Dogs*.
 - **📈 Interactive Power BI Dashboard:** Built dynamic DAX calculated measures and quadrant slicers plotting **Uplift Score vs. Baseline Retention Probability**.
 
+### Power BI Executive Dashboard
+![Power BI Churn Uplift Dashboard](assets/churn_powerbi_dashboard.png)
 
-https://github.com/user-attachments/assets/2c48237c-a5c0-4e10-973a-a5f8c9556c14
+### Live Streamlit App — [Launch Interactive App](https://customer-churn-uplift-pipeline.streamlit.app)
+![Streamlit Quadrant View](assets/streamlit_quadrant.png)
+![Streamlit Actionable Retention List](assets/streamlit_retention_list.png)
+
 
 ## 📈 Model Validation & MLOps Automation
 
@@ -56,7 +61,7 @@ Unlike standard classification models evaluated with ROC-AUC, Causal Uplift mode
 ### 1. Clone this repository
 
 ```bash
-git clone [https://github.com/Satya12319/customer-churn-uplift-pipeline.git](https://github.com/Satya12319/customer-churn-uplift-pipeline.git)
+git clone https://github.com/Satya12319/customer-churn-uplift-pipeline.git
 cd customer-churn-uplift-pipeline
 ```
 
